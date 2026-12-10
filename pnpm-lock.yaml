@@ -10,13 +10,13 @@ importers:
     devDependencies:
       '@luxass/eslint-config':
         specifier: ^4.18.1
-        version: 4.19.0(@vue/compiler-sfc@3.4.21)(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1)))
+        version: 4.19.0(@vue/compiler-sfc@3.4.21)(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1)))
       '@luxass/eslint-utils':
         specifier: ^0.1.1
         version: 0.1.1(eslint@9.39.5)
       '@types/node':
-        specifier: ^22.0.0
-        version: 22.16.0
+        specifier: ^26.0.0
+        version: 26.6.12
       '@typescript-eslint/parser':
         specifier: ^8.31.0
         version: 8.74.0(eslint@9.39.5)(typescript@5.8.3)
@@ -31,7 +31,7 @@ importers:
         version: 9.39.5
       eslint-vitest-rule-tester:
         specifier: ^2.2.0
-        version: 2.3.0(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1)))
+        version: 2.3.0(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1)))
       tsup:
         specifier: ^8.4.0
         version: 8.5.0(postcss@8.5.34)(typescript@5.8.3)(yaml@2.7.1)
@@ -40,7 +40,7 @@ importers:
         version: 5.8.3
       vitest:
         specifier: ^4.0.0
-        version: 4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1))
+        version: 4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1))
 
 packages:
 
@@ -585,8 +585,8 @@ packages:
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
 
-  '@types/node@22.16.0':
-    resolution: {integrity: sha512-B2egV9wALML1JCpv3VQoQ+yesQKAmNMBIAY7OteVrikcOcAkWm+dGL6qpeCktPjAv6N1JLnhbNiqS35UpFyBsQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/unist@3.0.3':
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
@@ -1930,8 +1930,8 @@ packages:
   ufo@1.6.1:
     resolution: {integrity: sha512-9a4/uxlTWJ4+a5i0ooc1rU7C7YOw3wT+UGqdeNNHWnOF9qcMBgLRS+4IYUqbczewFx4mLEig6gawh7X6mFlEkA==}
 
-  undici-types@6.21.0:
-    resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
   unist-util-is@6.0.0:
     resolution: {integrity: sha512-2qCTHimwdxLfz+YzdGfkqNlH0tLi9xjTnHddPmJwtIG9MGsdbutfTc4P+haPD7l7Cjxf/WZj+we5qfVPvvxfYw==}
@@ -2344,7 +2344,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@luxass/eslint-config@4.19.0(@vue/compiler-sfc@3.4.21)(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1)))':
+  '@luxass/eslint-config@4.19.0(@vue/compiler-sfc@3.4.21)(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1)))':
     dependencies:
       '@antfu/install-pkg': 1.1.0
       '@clack/prompts': 0.11.0
@@ -2353,7 +2353,7 @@ snapshots:
       '@stylistic/eslint-plugin': 4.4.1(eslint@9.39.5)(typescript@5.8.3)
       '@typescript-eslint/eslint-plugin': 8.35.1(@typescript-eslint/parser@8.74.0(eslint@9.39.5)(typescript@5.8.3))(eslint@9.39.5)(typescript@5.8.3)
       '@typescript-eslint/parser': 8.74.0(eslint@9.39.5)(typescript@5.8.3)
-      '@vitest/eslint-plugin': 1.3.4(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1)))
+      '@vitest/eslint-plugin': 1.3.4(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1)))
       eslint: 9.39.5
       eslint-config-flat-gitignore: 2.1.0(eslint@9.39.5)
       eslint-flat-config-utils: 2.1.0
@@ -2520,9 +2520,9 @@ snapshots:
 
   '@types/ms@2.1.0': {}
 
-  '@types/node@22.16.0':
+  '@types/node@26.6.12':
     dependencies:
-      undici-types: 6.21.0
+      undici-types: 8.9.0
 
   '@types/unist@3.0.3': {}
 
@@ -2686,13 +2686,13 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       eslint-visitor-keys: 5.0.1
 
-  '@vitest/eslint-plugin@1.3.4(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1)))':
+  '@vitest/eslint-plugin@1.3.4(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1)))':
     dependencies:
       '@typescript-eslint/utils': 8.74.0(eslint@9.39.5)(typescript@5.8.3)
       eslint: 9.39.5
     optionalDependencies:
       typescript: 5.8.3
-      vitest: 4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1))
+      vitest: 4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1))
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
@@ -2706,13 +2706,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.0
 
-  '@vitest/mocker@4.1.12(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1))':
+  '@vitest/mocker@4.1.12(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.0.0(@types/node@22.16.0)(yaml@2.7.1)
+      vite: 7.0.0(@types/node@26.6.12)(yaml@2.7.1)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -3162,11 +3162,11 @@ snapshots:
 
   eslint-visitor-keys@5.0.1: {}
 
-  eslint-vitest-rule-tester@2.3.0(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1))):
+  eslint-vitest-rule-tester@2.3.0(eslint@9.39.5)(typescript@5.8.3)(vitest@4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1))):
     dependencies:
       '@typescript-eslint/utils': 8.74.0(eslint@9.39.5)(typescript@5.8.3)
       eslint: 9.39.5
-      vitest: 4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1))
+      vitest: 4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1))
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
@@ -4135,7 +4135,7 @@ snapshots:
 
   ufo@1.6.1: {}
 
-  undici-types@6.21.0: {}
+  undici-types@8.9.0: {}
 
   unist-util-is@6.0.0:
     dependencies:
@@ -4168,7 +4168,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1):
+  vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -4177,14 +4177,14 @@ snapshots:
       rollup: 4.69.3
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 22.16.0
+      '@types/node': 26.6.12
       fsevents: 2.3.3
       yaml: 2.7.1
 
-  vitest@4.1.12(@types/node@22.16.0)(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1)):
+  vitest@4.1.12(@types/node@26.6.12)(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.0.0(@types/node@22.16.0)(yaml@2.7.1))
+      '@vitest/mocker': 4.1.12(vite@7.0.0(@types/node@26.6.12)(yaml@2.7.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -4201,10 +4201,10 @@ snapshots:
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 7.0.0(@types/node@22.16.0)(yaml@2.7.1)
+      vite: 7.0.0(@types/node@26.6.12)(yaml@2.7.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 22.16.0
+      '@types/node': 26.6.12
     transitivePeerDependencies:
       - msw
 
